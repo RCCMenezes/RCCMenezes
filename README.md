@@ -15,7 +15,7 @@ A tecnologia só tem valor quando resolve um problema de negócio. Trabalho em t
 
 ## Experiência
 
-**MADER** (08/2026 – presente): Data Scientist & GeoAI Specialist
+**MADER** (07/2026 – presente): Data Scientist & GeoAI Specialist
 
 - Uso modelos públicos para identificar clientes em possível churn (que podem deixar de comprar).
 - Faço previsão de séries temporais com o Chronos, um modelo público da Amazon.
@@ -64,7 +64,7 @@ Technology only has value when it solves a business problem. I have worked in IT
 
 **Experience**
 
-- **MADER** (08/2026 – present), Data Scientist & GeoAI Specialist: I use public models to identify customers at risk of churn, forecast time series with Chronos, a public model from Amazon, and develop AI agents with smolagents.
+- **MADER** (07/2026 – present), Data Scientist & GeoAI Specialist: I use public models to identify customers at risk of churn, forecast time series with Chronos, a public model from Amazon, and develop AI agents with smolagents.
 - **Roundb, Innovation Consulting & Engineering** (07/2024 – 07/2026): street surface mapping in 6 German cities. I extracted 500,000 geotagged images from dozens of street videos, segmented them with Mask2Former into asphalt, brick and grass, and trained a Vision Transformer on thousands of segmented images, split into training and test sets, with over 90% accuracy on the test images.
 - **Graphical interface for z/OS** (2007): I developed a graphical interface to manage disks, files and catalogs on z/OS. With it, together with a company, I won an application to the Portuguese incentive programme QREN-NITEC.
 
