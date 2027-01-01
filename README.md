@@ -11,7 +11,27 @@ A tecnologia só tem valor quando resolve um problema de negócio. Trabalho em t
 - **IA aplicada e previsão:** previsão de vendas, sistemas de recomendação, visão por computador e respostas de IA apoiadas em documentos.
 - **Dados geográficos:** imagens de satélite, mapas e análise espacial, com mestrado em Ordenamento do Território e Sistemas de Informação Geográfica (Universidade NOVA de Lisboa).
 - [**Process mining**](https://github.com/RCCMenezes/process-mining) (análise de processos a partir dos registos de eventos): sobretudo a fase de descoberta, para encontrar gargalos e deficiências, com bupaR e PM4Py.
-- **Mainframe** (z/OS, iSeries, DB2, VSAM): análise e melhoria de desempenho. Um trabalho noturno passou de 2 horas para 15 minutos, só por retirar dois ficheiros que ainda não eram precisos.
+- **Mainframe** (z/OS, iSeries, DB2, VSAM): análise e melhoria de desempenho. Ver a secção [Mainframe](#mainframe).
+
+## Experiência
+
+**Roundb, Innovation Consulting & Engineering** (07/2024 – 07/2026): mapeamento de superfícies de ruas em 6 cidades da Alemanha
+
+- Extraí 500.000 imagens com coordenadas geográficas, a partir de dezenas de vídeos recolhidos nas ruas.
+- Segmentei-as com o Mask2Former em asfalto, tijolo e relva.
+- Treinei um Vision Transformer com milhares de imagens segmentadas, separadas em treino e teste, com precisão superior a 90 % nas imagens de teste.
+
+**Interface gráfica para z/OS** (2007)
+
+- Desenvolvi uma interface gráfica para gerir discos, ficheiros e catálogos no z/OS. Com ela venci, em conjunto com uma empresa, uma candidatura ao programa português de incentivos QREN-NITEC.
+
+## Mainframe
+
+Iniciei funções na Fininvest em 1988, onde fui coordenador de equipa.
+
+- **Ferramentas e ambiente:** TSO, ROSCOE, JCL, VSAM, DB2, MAINVIEW, SMS e SMB.
+- **Documentação de processos:** gerei mais de 10.000 fluxos de JCL (as instruções dos trabalhos em lote) com Graphviz, a partir do MAINVIEW, para esclarecer reinícios e corrigir desvios.
+- **Desempenho:** um trabalho noturno passou de 2 horas para 15 minutos, só por retirar dois ficheiros que ainda não eram precisos.
 
 ## Projetos principais
 
@@ -35,6 +55,21 @@ A tecnologia só tem valor quando resolve um problema de negócio. Trabalho em t
 **I find problems hidden in data and processes, and I build the solution.**
 
 Technology only has value when it solves a business problem. I have worked in IT since the 1980s, and I combine applied AI and forecasting, geographic data, [process mining](https://github.com/RCCMenezes/process-mining) (mainly discovery, with bupaR and PM4Py) and mainframe systems.
+
+**Experience**
+
+- **Roundb, Innovation Consulting & Engineering** (07/2024 – 07/2026): street surface mapping in 6 German cities. I extracted 500,000 geotagged images from dozens of street videos, segmented them with Mask2Former into asphalt, brick and grass, and trained a Vision Transformer on thousands of segmented images, split into training and test sets, with over 90% accuracy on the test images.
+- **Graphical interface for z/OS** (2007): I developed a graphical interface to manage disks, files and catalogs on z/OS. With it, together with a company, I won an application to the Portuguese incentive programme QREN-NITEC.
+
+**Mainframe**
+
+I started at Fininvest in 1988, where I was a team coordinator.
+
+- **Tools and environment:** TSO, ROSCOE, JCL, VSAM, DB2, MAINVIEW, SMS and SMB.
+- **Process documentation:** I generated more than 10,000 JCL (batch job instructions) flow diagrams with Graphviz, from MAINVIEW, to clarify restarts and correct deviations.
+- **Performance:** a nightly job went from 2 hours to 15 minutes, just by removing two files that were not needed yet.
+
+**Projects**
 
 > **Note:** these repositories bring together applications I developed over time, some of them several years ago, updated and published on GitHub in December 2026.
 
