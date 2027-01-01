@@ -15,6 +15,8 @@ A tecnologia só tem valor quando resolve um problema de negócio. Trabalho em t
 
 ## Projetos principais
 
+> **Aviso:** estes repositórios reúnem aplicações que desenvolvi ao longo do tempo, algumas há vários anos, atualizadas e publicadas no GitHub em dezembro de 2026.
+
 | Projeto | Que problema resolve |
 |---|---|
 | [**S-CHAIN**](https://github.com/RCCMenezes/S-CHAIN) | Quanto se vai vender nos próximos 6 meses, por armazém e por produto? Previsão com o modelo Chronos-2, da Amazon, testada em 4 períodos passados. Dados fictícios. |
@@ -33,6 +35,8 @@ A tecnologia só tem valor quando resolve um problema de negócio. Trabalho em t
 **I find problems hidden in data and processes, and I build the solution.**
 
 Technology only has value when it solves a business problem. I have worked in IT since the 1980s, and I combine applied AI and forecasting, geographic data, [process mining](https://github.com/RCCMenezes/process-mining) (mainly discovery, with bupaR and PM4Py) and mainframe systems.
+
+> **Note:** these repositories bring together applications I developed over time, some of them several years ago, updated and published on GitHub in December 2026.
 
 Main projects: [S-CHAIN](https://github.com/RCCMenezes/S-CHAIN) (six-month sales forecast by warehouse, on fictitious data), [process-mining](https://github.com/RCCMenezes/process-mining) (where a process stalls and what to do about it: insurance claims, simulated data, and environmental permits, real data from an anonymous municipality), [churn-clientes](https://github.com/RCCMenezes/churn-clientes) (which customers may stop buying or buy less, and why, using public models on fictitious data), [SAM](https://github.com/RCCMenezes/SAM) (one-click image cut-outs with Meta's public Segment Anything Model, running on your own computer), [ukraine-osint-thermal-monitor](https://github.com/RCCMenezes/ukraine-osint-thermal-monitor) (which fires in Ukraine may be linked to attacks) and [gdal-studio](https://github.com/RCCMenezes/gdal-studio) (geographic data in the browser).
 
