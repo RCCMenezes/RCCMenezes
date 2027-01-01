@@ -33,7 +33,7 @@ A tecnologia só tem valor quando resolve um problema de negócio. Trabalho em t
 
 ## Mainframe
 
-Iniciei funções na Fininvest em 1988, onde fui coordenador de equipa.
+Trabalhei na Fininvest de 1984 a 1988, onde fui coordenador de equipa.
 
 - **Ferramentas e ambiente:** TSO, ROSCOE, JCL, VSAM, DB2, MAINVIEW, SMS e SMB.
 - **Documentação de processos:** gerei mais de 10.000 fluxos de JCL (as instruções dos trabalhos em lote) com Graphviz, a partir do MAINVIEW, para esclarecer reinícios e corrigir desvios.
@@ -70,7 +70,7 @@ Technology only has value when it solves a business problem. I have worked in IT
 
 **Mainframe**
 
-I started at Fininvest in 1988, where I was a team coordinator.
+I worked at Fininvest from 1984 to 1988, where I was a team coordinator.
 
 - **Tools and environment:** TSO, ROSCOE, JCL, VSAM, DB2, MAINVIEW, SMS and SMB.
 - **Process documentation:** I generated more than 10,000 JCL (batch job instructions) flow diagrams with Graphviz, from MAINVIEW, to clarify restarts and correct deviations.
